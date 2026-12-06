@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03392649bbdaa6f43b975ddb2b6f19dc, type: 3}
+  m_Name: NPC_grey_quill_boss
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.NpcDataSO
+  _id: npc_grey_quill_boss
+  _displayName: "\uC0BC\uBB18 \uC815\uCE58\uC9C0\uB3C4\uC6D0"
+  _species: {fileID: 11400000, guid: 7f415375e6b7c144ea09e467c26601bd, type: 2}
+  _faction: {fileID: 11400000, guid: 4320a195925b69848a9c1b9de6e6b667, type: 2}
+  _schedule: {fileID: 11400000, guid: 5233d0af561b8a040b89583a2a9ab3bf, type: 2}
+  _portrait: {fileID: 0}
+  _isOfficer: 1
+  _bio: "\uC7BF\uBE5B \uD39C\uCD09\uD68C \uC218\uC7A5. \uC11C\uB958 \uD55C \uC7A5\uC73C\uB85C
+    \uB204\uAD6C\uB4E0 \uC0AC\uB77C\uC9C0\uAC8C \uB9CC\uB4E0\uB2E4."

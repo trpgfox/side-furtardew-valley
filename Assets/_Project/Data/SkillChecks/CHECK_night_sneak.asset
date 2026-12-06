@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 219b9c209b4c4ac4dab0f3abed2f31ad, type: 3}
+  m_Name: CHECK_night_sneak
+  m_EditorClassIdentifier: Furtardew.Survival::Furtardew.Survival.SkillCheckDefinitionSO
+  _id: check_night_sneak
+  _displayName: "\uC57C\uAC04 \uC7A0\uC785"
+  _attribute: 1
+  _difficulty: 8
+  _successText: "\uBD88\uCE68\uBC88\uC758 \uC190\uC804\uB4F1\uC774 \uB4F1 \uB4A4\uB97C
+    \uC2A4\uCCD0 \uC9C0\uB098\uAC14\uB2E4."
+  _failureText: "\"\uAC70\uAE30 \uB204\uAD6C\uC57C!\""

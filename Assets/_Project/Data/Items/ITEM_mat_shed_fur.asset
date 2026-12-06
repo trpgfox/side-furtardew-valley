@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0156faf18c655240935384eb9ecbd23, type: 3}
+  m_Name: ITEM_mat_shed_fur
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.ItemDataSO
+  _id: mat_shed_fur
+  _displayName: "\uD138\uAC08\uC774 \uD138\uBB49\uCE58"
+  _description: "\uBD04\uB9C8\uB2E4 \uC218\uBD81\uC774 \uBE60\uC9C0\uB294 \uD138."
+  _icon: {fileID: 0}
+  _category: 6
+  _maxStack: 50
+  _isContraband: 0
+  _scent: 0
+  _concealPower: 0
+  _nutrition: 0
+  _healthRestore: 0
+  _sanityRestore: 0
+  _suspicionChange: 0
+  _isStimulant: 0
+  _blackMarketValue: 1
+  _carriedBonuses: []

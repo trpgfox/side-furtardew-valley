@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 493855cd5b606f645b6fd05986b1094f, type: 3}
+  m_Name: DB_Recipes
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.RecipeDatabaseSO
+  _entries:
+  - {fileID: 11400000, guid: dfd6c62be8cd84546afef1e1dfe1b639, type: 2}
+  - {fileID: 11400000, guid: 24954a923dd146442b0b21241f6308ef, type: 2}
+  - {fileID: 11400000, guid: 9ccf5678bfae0774fa8387b795fbc828, type: 2}
+  - {fileID: 11400000, guid: 8456ca7087ab6754ea3095e2314e4d79, type: 2}
+  - {fileID: 11400000, guid: b6e814e336b680e4fa2620ab961de0ce, type: 2}
+  - {fileID: 11400000, guid: 7b327d44284077543be7ea3ccd1424ea, type: 2}
+  - {fileID: 11400000, guid: bbd1a9e60f0d8a643840460a841951dd, type: 2}
+  - {fileID: 11400000, guid: 13e84a9d0fab755489787366ffc17c1f, type: 2}
+  - {fileID: 11400000, guid: dca8a7bb380d68e42b2a37c0f167229a, type: 2}
+  - {fileID: 11400000, guid: b539f13d28dbc7e4ab8b15c7546ec41d, type: 2}

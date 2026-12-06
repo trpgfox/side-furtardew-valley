@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b75416a34947b54b951cea8f4cd84ad, type: 3}
+  m_Name: RECIPE_cashmere_liner
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.RecipeDataSO
+  _id: recipe_cashmere_liner
+  _displayName: "\uCE90\uC2DC\uBBF8\uC5B4 \uB0B4\uD53C \uC9DC\uAE30"
+  _ingredients:
+  - _item: {fileID: 11400000, guid: 01a8ee652f7d8ec40aaebae687d1080d, type: 2}
+    _count: 6
+  _output:
+    _item: {fileID: 11400000, guid: 8d5e6c1ce5188134b931b6fb96529c62, type: 2}
+    _count: 1
+  _station: 1
+  _craftMinutes: 90
+  _skillCheck: {fileID: 11400000, guid: 54630adc20cc3d146841d23937a45f83, type: 2}
+  _suspicionOnFailure: 4
+  _isIllicit: 1

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fa3fb8a7d4a6234b82bd8d43548ffde, type: 3}
+  m_Name: CROP_mushroom
+  m_EditorClassIdentifier: Furtardew.Farming::Furtardew.Farming.CropDataSO
+  _id: crop_mushroom
+  _displayName: "\uACE0\uB2E8\uBC31 \uBC84\uC12F"
+  _seedItem: {fileID: 11400000, guid: fc2392b59c734a24f9c9c3ed76f7af61, type: 2}
+  _harvestItem: {fileID: 11400000, guid: 40c77e480db532b448271577d842239f, type: 2}
+  _stageDays: 010000000100000001000000
+  _seasons: 15
+  _yieldMin: 1
+  _yieldMax: 3
+  _regrowDays: 0
+  _isQuotaCrop: 0
+  _stageTiles: []
+  _harvestableTile: {fileID: 0}
+  _witheredTile: {fileID: 0}

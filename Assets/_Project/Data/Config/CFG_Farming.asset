@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c70e5d4fc251a0418fc27b9537a4d90, type: 3}
+  m_Name: CFG_Farming
+  m_EditorClassIdentifier: Furtardew.Farming::Furtardew.Farming.FarmingConfigSO
+  _dailyQuota: 6
+  _shortfallSanityPenaltyPerUnit: 1
+  _shortfallHealthPenalty: 8
+  _shortfallSuspicion: 3
+  _skimCheck: {fileID: 11400000, guid: 702eb8c5cbffc814b966e37f96d177cb, type: 2}
+  _maxSkimPerHarvest: 2
+  _skimFailSuspicion: 8
+  _skimCriticalFailSuspicion: 20
+  _tillMinutes: 10
+  _plantMinutes: 5
+  _waterMinutes: 5
+  _harvestMinutes: 5

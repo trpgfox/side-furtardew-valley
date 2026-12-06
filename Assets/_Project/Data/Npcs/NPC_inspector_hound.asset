@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03392649bbdaa6f43b975ddb2b6f19dc, type: 3}
+  m_Name: NPC_inspector_hound
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.NpcDataSO
+  _id: npc_inspector_hound
+  _displayName: "\uACAC\uCDA9\uC131 \uBCF4\uC704\uBD80 \uC9C0\uB3C4\uC6D0"
+  _species: {fileID: 11400000, guid: 33782652a465c06498537b5bcf9566cc, type: 2}
+  _faction: {fileID: 0}
+  _schedule: {fileID: 11400000, guid: 433cf3efbbf49ff4fa36481221f5538c, type: 2}
+  _portrait: {fileID: 0}
+  _isOfficer: 1
+  _bio: "\uAD00\uBB3C\uB300 \uAC80\uC5F4 \uB2F4\uB2F9. \uCF54\uB05D\uC5D0 \uAC78\uB9AC\uBA74
+    \uB05D\uC774\uB2E4."

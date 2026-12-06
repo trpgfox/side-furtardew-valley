@@ -1,0 +1,21 @@
+{
+    "name": "Furtardew.UI",
+    "rootNamespace": "Furtardew.UI",
+    "references": [
+        "Furtardew.Core",
+        "Furtardew.Survival",
+        "Furtardew.Items",
+        "Furtardew.Farming",
+        "Furtardew.Factions",
+        "Furtardew.Stealth"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

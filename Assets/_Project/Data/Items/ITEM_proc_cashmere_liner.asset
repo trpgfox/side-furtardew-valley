@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0156faf18c655240935384eb9ecbd23, type: 3}
+  m_Name: ITEM_proc_cashmere_liner
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.ItemDataSO
+  _id: proc_cashmere_liner
+  _displayName: "\uD138\uAC08\uC774 \uCE90\uC2DC\uBBF8\uC5B4 \uB0B4\uD53C"
+  _description: "\uBAA8\uC544\uB454 \uD138\uB85C \uC9E0 \uB530\uB73B\uD55C \uB0B4\uD53C."
+  _icon: {fileID: 0}
+  _category: 3
+  _maxStack: 5
+  _isContraband: 1
+  _scent: 1
+  _concealPower: 0
+  _nutrition: 0
+  _healthRestore: 0
+  _sanityRestore: 0
+  _suspicionChange: 0
+  _isStimulant: 0
+  _blackMarketValue: 20
+  _carriedBonuses: []

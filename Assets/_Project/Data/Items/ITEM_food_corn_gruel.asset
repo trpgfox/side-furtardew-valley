@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0156faf18c655240935384eb9ecbd23, type: 3}
+  m_Name: ITEM_food_corn_gruel
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.ItemDataSO
+  _id: food_corn_gruel
+  _displayName: "\uAC15\uB0C9\uC774 \uC8FD"
+  _description: "\uBC30\uC2DD \uC9EC\uBC25. \uB9E4\uC77C \uBA39\uC73C\uBA74 \uC601\uC591\uC2E4\uC870."
+  _icon: {fileID: 0}
+  _category: 2
+  _maxStack: 10
+  _isContraband: 0
+  _scent: 0
+  _concealPower: 0
+  _nutrition: 1
+  _healthRestore: 2
+  _sanityRestore: 0
+  _suspicionChange: 0
+  _isStimulant: 0
+  _blackMarketValue: 0
+  _carriedBonuses: []

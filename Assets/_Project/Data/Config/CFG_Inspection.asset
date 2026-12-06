@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d971035bd84ba1e47985f2533f880684, type: 3}
+  m_Name: CFG_Inspection
+  m_EditorClassIdentifier: Furtardew.Stealth::Furtardew.Stealth.InspectionConfigSO
+  _triggerPhase: 5
+  _scheduledIntervalDays: 7
+  _baseRandomChancePercent: 10
+  _suspicionChanceCentiPercent: 50
+  _focusedSuspicionThreshold: 60
+  _concealCheck: {fileID: 11400000, guid: fecead48318be7041871f5a09f7924c8, type: 2}
+  _scentPerDifficultyStep: 3
+  _suspicionOnCaught: 25
+  _sanityOnCaught: 10
+  _brigDaysOnCaught: 1
+  _brigDaysOnCriticalFailure: 3
+  _suspicionReliefOnClean: 5
+  _suspicionReliefOnBluff: 2

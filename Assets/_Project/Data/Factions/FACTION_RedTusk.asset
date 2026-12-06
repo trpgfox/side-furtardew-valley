@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b05d976be5cbd409795431a4356440, type: 3}
+  m_Name: FACTION_RedTusk
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.FactionDataSO
+  _id: faction_red_tusk
+  _displayName: "\uBD89\uC740 \uC5C4\uB2C8\uD30C"
+  _description: "\uBB34\uD22C\uD30C \uAD70\uBC8C. \uD798\uC774 \uACE7 \uC0AC\uC0C1\uC774\uB2E4."
+  _emblem: {fileID: 0}
+  _color: {r: 0.72, g: 0.16, b: 0.14, a: 1}
+  _memberSpecies:
+  - {fileID: 11400000, guid: ae408ccdab812ce43936afb5d30bb6e2, type: 2}
+  - {fileID: 11400000, guid: 84c5bc92f6ae68e42989a212c3379dbe, type: 2}
+  - {fileID: 11400000, guid: f84f81dc08e6f944fb65a8f1b2e6f258, type: 2}
+  - {fileID: 11400000, guid: d455a6b2e63e3c54da4649175958b115, type: 2}
+  _giftPreferences:
+  - Item: {fileID: 11400000, guid: 3ecb8c719ac680343ab8d7703c2a3851, type: 2}
+    Affinity: 12
+  - Item: {fileID: 11400000, guid: 7bb9fee39457846449dc30cadc5bf5fd, type: 2}
+    Affinity: 10
+  - Item: {fileID: 11400000, guid: fcc640aadd2caf24daea8b8bc5f225b3, type: 2}
+    Affinity: 4
+  - Item: {fileID: 11400000, guid: 40c77e480db532b448271577d842239f, type: 2}
+    Affinity: 3
+  - Item: {fileID: 11400000, guid: bcfd607ca38771c409ef9fc142e392f5, type: 2}
+    Affinity: -3
+  _defaultGiftAffinity: 1
+  _tiers:
+  - Threshold: 10
+    Title: "\uC5BC\uAD74 \uC544\uB294 \uC2E0\uBCD1"
+    Perks: 1
+  - Threshold: 35
+    Title: "\uC5C4\uB2C8 \uD615\uC81C"
+    Perks: 2
+  - Threshold: 70
+    Title: "\uB3CC\uACA9\uB300\uC7A5"
+    Perks: 128
+  _rivals:
+  - {fileID: 11400000, guid: 4320a195925b69848a9c1b9de6e6b667, type: 2}
+  _endingRouteId: ending_coup
+  _endingSummary: "\uBB34\uB825 \uCFE0\uB370\uD0C0 \u2014 \uC7A5\uAC11\uCC28\uB85C
+    \uC815\uBB38\uC744 \uC815\uBA74 \uB3CC\uD30C\uD55C\uB2E4."

@@ -1,0 +1,14 @@
+{
+    "name": "Furtardew.Stealth",
+    "rootNamespace": "Furtardew.Stealth",
+    "references": ["Furtardew.Core", "Furtardew.Survival", "Furtardew.Items", "Furtardew.Factions"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Furtardew.Factions",
+    "rootNamespace": "Furtardew.Factions",
+    "references": ["Furtardew.Core", "Furtardew.Survival", "Furtardew.Items"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b75416a34947b54b951cea8f4cd84ad, type: 3}
+  m_Name: RECIPE_calming_potion
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.RecipeDataSO
+  _id: recipe_calming_potion
+  _displayName: "\uC9C4\uC815 \uD3EC\uC158 \uC870\uC81C"
+  _ingredients:
+  - _item: {fileID: 11400000, guid: ac7e6b34deb7a9e45b53be13bf1d43d4, type: 2}
+    _count: 1
+  - _item: {fileID: 11400000, guid: 7a063ce5dd6577842a7b6ef6e2a53ee9, type: 2}
+    _count: 2
+  _output:
+    _item: {fileID: 11400000, guid: 91f2fa8fe17f7ba4998a66b8966076d6, type: 2}
+    _count: 1
+  _station: 1
+  _craftMinutes: 45
+  _skillCheck: {fileID: 11400000, guid: 54630adc20cc3d146841d23937a45f83, type: 2}
+  _suspicionOnFailure: 6
+  _isIllicit: 1

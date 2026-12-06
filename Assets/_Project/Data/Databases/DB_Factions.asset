@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98340cfb4320d3a4c9050d9c780375db, type: 3}
+  m_Name: DB_Factions
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.FactionDatabaseSO
+  _entries:
+  - {fileID: 11400000, guid: 006418a6b23e84246848a183a2327f91, type: 2}
+  - {fileID: 11400000, guid: 3c7a8505d19ad7a439eef9f4a10eefb4, type: 2}
+  - {fileID: 11400000, guid: 4320a195925b69848a9c1b9de6e6b667, type: 2}

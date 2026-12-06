@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e32e43e4681d1a4fa25f95b7173fadc, type: 3}
+  m_Name: DB_Crops
+  m_EditorClassIdentifier: Furtardew.Farming::Furtardew.Farming.CropDatabaseSO
+  _entries:
+  - {fileID: 11400000, guid: a82ef89c91dccf34f8f264bb10b9470d, type: 2}
+  - {fileID: 11400000, guid: 63d88f30ac6c2e94ebecf89dd4780525, type: 2}
+  - {fileID: 11400000, guid: e23994d539365784aae2bbbc8f3ffecd, type: 2}
+  - {fileID: 11400000, guid: c4576e5440b6b2b478a69215a018b368, type: 2}
+  - {fileID: 11400000, guid: 49e66aa788e9be54184324d4f107399c, type: 2}
+  - {fileID: 11400000, guid: 3a51d0e47a4ebcf4e8730673b80e5798, type: 2}
+  - {fileID: 11400000, guid: c7a86e316b3b6d14cb1a867c6f9958b7, type: 2}
+  - {fileID: 11400000, guid: 323b78168e5fcff418fb30ad39e4f92e, type: 2}

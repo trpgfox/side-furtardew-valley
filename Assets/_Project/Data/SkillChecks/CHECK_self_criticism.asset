@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 219b9c209b4c4ac4dab0f3abed2f31ad, type: 3}
+  m_Name: CHECK_self_criticism
+  m_EditorClassIdentifier: Furtardew.Survival::Furtardew.Survival.SkillCheckDefinitionSO
+  _id: check_self_criticism
+  _displayName: "\uC0DD\uD65C\uCD1D\uD654 \uC124\uB4DD"
+  _attribute: 2
+  _difficulty: 8
+  _successText: "\uB208\uBB3C\uC758 \uC790\uC544\uBE44\uD310\uC5D0 \uBD84\uC870\uC7A5\uC774
+    \uACE0\uAC1C\uB97C \uB044\uB355\uC600\uB2E4."
+  _failureText: "\"\uB3D9\uBB34\uC758 \uBC18\uC131\uC5D0\uB294 \uC9C4\uC815\uC131\uC774
+    \uC5C6\uC18C.\""

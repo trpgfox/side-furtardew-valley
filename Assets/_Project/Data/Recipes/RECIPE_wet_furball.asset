@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b75416a34947b54b951cea8f4cd84ad, type: 3}
+  m_Name: RECIPE_wet_furball
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.RecipeDataSO
+  _id: recipe_wet_furball
+  _displayName: "\uC816\uC740 \uD138\uBB49\uCE58"
+  _ingredients:
+  - _item: {fileID: 11400000, guid: 01a8ee652f7d8ec40aaebae687d1080d, type: 2}
+    _count: 2
+  _output:
+    _item: {fileID: 11400000, guid: f4cf50422c2f00447b821d205e274382, type: 2}
+    _count: 1
+  _station: 0
+  _craftMinutes: 10
+  _skillCheck: {fileID: 0}
+  _suspicionOnFailure: 0
+  _isIllicit: 0

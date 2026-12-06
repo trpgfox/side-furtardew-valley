@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ea6b4dcd794ad942b8bbe97ce80daa3, type: 3}
+  m_Name: CFG_Survival
+  m_EditorClassIdentifier: Furtardew.Survival::Furtardew.Survival.SurvivalConfigSO
+  _maxHealth: 100
+  _maxSanity: 100
+  _maxSuspicion: 100
+  _startHealth: 80
+  _startSanity: 70
+  _startSuspicion: 10
+  _baseAttributes:
+  - Attribute: 0
+    Value: 1
+  - Attribute: 1
+    Value: 1
+  - Attribute: 2
+    Value: 0
+  - Attribute: 3
+    Value: 0
+  - Attribute: 4
+    Value: 0
+  _dailySanityDrain: 4
+  _dailySuspicionDecay: 3
+  _dailyHealthRegen: 5
+  _gruelDaysForMalnutrition: 3
+  _malnourishedMaxHealthPenalty: 25
+  _starvationHealthPenalty: 15
+  _carnivoreGruelSanityPenalty: 4
+  _passOutHealthPenalty: 15
+  _passOutSanityPenalty: 5
+  _hibernationSanityPenalty: 8
+  _focusedInspectionSuspicion: 60
+  _frenzySanityRecovery: 30
+  _brigDailySanityLoss: 10
+  _brigSuspicionRelief: 10

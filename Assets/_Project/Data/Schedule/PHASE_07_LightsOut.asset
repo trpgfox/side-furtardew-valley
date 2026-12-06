@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ae8827e8cf30214f80406b34c9cf731, type: 3}
+  m_Name: PHASE_07_LightsOut
+  m_EditorClassIdentifier: Furtardew.Core::Furtardew.Core.DayPhaseSO
+  _id: phase_lights_out
+  _displayName: "\uC18C\uB4F1 \xB7 \uBD88\uCE68\uBC88 \uC21C\uCC30"
+  _phaseType: 6
+  _startHour: 21
+  _startMinute: 0
+  _allowedActivities: 96
+  _surveillance: 3
+  _ambientLight: 0.2
+  _announcement: "\uC18C\uB4F1! \uC9C0\uAE08\uBD80\uD130 \uC774\uB3D9 \uC2DC \uC989\uC2DC
+    \uBCF4\uACE0."

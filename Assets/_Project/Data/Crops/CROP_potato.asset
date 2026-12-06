@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fa3fb8a7d4a6234b82bd8d43548ffde, type: 3}
+  m_Name: CROP_potato
+  m_EditorClassIdentifier: Furtardew.Farming::Furtardew.Farming.CropDataSO
+  _id: crop_potato
+  _displayName: "\uAC10\uC790"
+  _seedItem: {fileID: 11400000, guid: 396659c451e6113448bf2095a40139af, type: 2}
+  _harvestItem: {fileID: 11400000, guid: e85e0b4834b521c4482a8cadcbec8f40, type: 2}
+  _stageDays: 010000000200000001000000
+  _seasons: 5
+  _yieldMin: 1
+  _yieldMax: 3
+  _regrowDays: 0
+  _isQuotaCrop: 1
+  _stageTiles: []
+  _harvestableTile: {fileID: 0}
+  _witheredTile: {fileID: 0}

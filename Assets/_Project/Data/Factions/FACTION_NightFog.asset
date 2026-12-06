@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b05d976be5cbd409795431a4356440, type: 3}
+  m_Name: FACTION_NightFog
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.FactionDataSO
+  _id: faction_night_fog
+  _displayName: "\uBC24\uC548\uAC1C \uC0C1\uB2E8"
+  _description: "\uBC00\uC218\uC640 \uC7A5\uB9C8\uB2F9\uC744 \uC954 \uC57C\uD589\uC131
+    \uC0C1\uC778 \uC870\uC9C1."
+  _emblem: {fileID: 0}
+  _color: {r: 0.29, g: 0.33, b: 0.55, a: 1}
+  _memberSpecies:
+  - {fileID: 11400000, guid: 6a4d5a3a992f49e4dbc5ff6bcb7e0c50, type: 2}
+  - {fileID: 11400000, guid: 7c0022a492a918a48a9b1b1a911f7533, type: 2}
+  - {fileID: 11400000, guid: 168277ffaaa7aa646a3d1be457fe1379, type: 2}
+  - {fileID: 11400000, guid: 6c9a209ab9d8e5b4e83d9dbad46e3aa7, type: 2}
+  _giftPreferences:
+  - Item: {fileID: 11400000, guid: d2c106703d7be0a42857aaf8a4c03870, type: 2}
+    Affinity: 10
+  - Item: {fileID: 11400000, guid: 8455ddc9f73ebf14bb6c4bebea51ae9d, type: 2}
+    Affinity: 12
+  - Item: {fileID: 11400000, guid: fcc640aadd2caf24daea8b8bc5f225b3, type: 2}
+    Affinity: 6
+  - Item: {fileID: 11400000, guid: 560724641a2893b439e846fd3a21d965, type: 2}
+    Affinity: 5
+  - Item: {fileID: 11400000, guid: be4f275457d48da479bad7409f2784e6, type: 2}
+    Affinity: -2
+  _defaultGiftAffinity: 1
+  _tiers:
+  - Threshold: 10
+    Title: "\uB2E8\uACE8\uC190\uB2D8"
+    Perks: 4
+  - Threshold: 35
+    Title: "\uBC24\uC548\uAC1C \uC5F0\uB77D\uCC45"
+    Perks: 8
+  - Threshold: 70
+    Title: "\uC120\uC8FC\uC758 \uB3D9\uC5C5\uC790"
+    Perks: 256
+  _rivals:
+  - {fileID: 11400000, guid: 4320a195925b69848a9c1b9de6e6b667, type: 2}
+  _endingRouteId: ending_river
+  _endingSummary: "\uAD6D\uACBD \uAC15 \uB3C4\uD558 \u2014 \uBC00\uC218\uC120 \uD654\uBB3C\uCE78\uC5D0
+    \uC228\uC5B4 \uD0C8\uCD9C\uD55C\uB2E4."

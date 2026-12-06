@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ae8827e8cf30214f80406b34c9cf731, type: 3}
+  m_Name: PHASE_02_FarmLabor
+  m_EditorClassIdentifier: Furtardew.Core::Furtardew.Core.DayPhaseSO
+  _id: phase_farm_labor
+  _displayName: "\uC624\uC804 \uBD80\uC5C5\uBC2D \uB178\uC5ED"
+  _phaseType: 1
+  _startHour: 7
+  _startMinute: 0
+  _allowedActivities: 1
+  _surveillance: 2
+  _ambientLight: 1
+  _announcement: "\uAD70\uB7C9\uBBF8 \uD560\uB2F9\uB7C9\uC744 \uC644\uC218\uD558\uB77C.
+    \uB09F\uC54C \uD558\uB098\uB3C4 \uC778\uBBFC\uC758 \uAC83\uC774\uB2E4."

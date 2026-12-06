@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0156faf18c655240935384eb9ecbd23, type: 3}
+  m_Name: ITEM_proc_awakening_pill
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.ItemDataSO
+  _id: proc_awakening_pill
+  _displayName: "\uAC01\uC131 \uD658\uC57D"
+  _description: "\uB3D9\uBA74 \uC218\uC778\uC744 \uAE68\uC6B4\uB2E4. \uACA8\uC6B8
+    \uD544\uC218\uD488."
+  _icon: {fileID: 0}
+  _category: 3
+  _maxStack: 10
+  _isContraband: 1
+  _scent: 1
+  _concealPower: 0
+  _nutrition: 0
+  _healthRestore: 0
+  _sanityRestore: 0
+  _suspicionChange: 0
+  _isStimulant: 1
+  _blackMarketValue: 12
+  _carriedBonuses: []

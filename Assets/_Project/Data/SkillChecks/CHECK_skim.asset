@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 219b9c209b4c4ac4dab0f3abed2f31ad, type: 3}
+  m_Name: CHECK_skim
+  m_EditorClassIdentifier: Furtardew.Survival::Furtardew.Survival.SkillCheckDefinitionSO
+  _id: check_skim
+  _displayName: "\uC218\uD655\uBB3C \uBE7C\uB3CC\uB9AC\uAE30"
+  _attribute: 0
+  _difficulty: 8
+  _successText: "\uAC15\uB0C9\uC774 \uBA87 \uC54C\uC774 \uC18C\uB9E4 \uC18D\uC73C\uB85C
+    \uC0AC\uB77C\uC84C\uB2E4."
+  _failureText: "\uAC10\uC2DC\uBCD1\uC758 \uB208\uC774 \uB2F9\uC2E0\uC758 \uBD88\uB8E9\uD55C
+    \uC8FC\uBA38\uB2C8\uC5D0 \uAF42\uD614\uB2E4."

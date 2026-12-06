@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03392649bbdaa6f43b975ddb2b6f19dc, type: 3}
+  m_Name: NPC_night_fog_boss
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.NpcDataSO
+  _id: npc_night_fog_boss
+  _displayName: "\uC218\uB9AC \uC7A5\uB9C8\uB2F9 \uC544\uBC14\uC774"
+  _species: {fileID: 11400000, guid: 6a4d5a3a992f49e4dbc5ff6bcb7e0c50, type: 2}
+  _faction: {fileID: 11400000, guid: 3c7a8505d19ad7a439eef9f4a10eefb4, type: 2}
+  _schedule: {fileID: 11400000, guid: 5233d0af561b8a040b89583a2a9ab3bf, type: 2}
+  _portrait: {fileID: 0}
+  _isOfficer: 1
+  _bio: "\uBC24\uC548\uAC1C \uC0C1\uB2E8\uC758 \uC6B0\uB450\uBA38\uB9AC. \uB0AE\uC5D0\uB294
+    \uB298 \uC878\uACE0 \uC788\uB2E4."

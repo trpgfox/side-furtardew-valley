@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0156faf18c655240935384eb9ecbd23, type: 3}
+  m_Name: ITEM_spawn_mushroom
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.ItemDataSO
+  _id: spawn_mushroom
+  _displayName: "\uBC84\uC12F \uC885\uADE0"
+  _description: "\uC5B4\uB450\uC6B4 \uACF3\uC5D0\uC11C \uC790\uB77C\uB294 \uACE0\uB2E8\uBC31
+    \uC2DD\uB7C9."
+  _icon: {fileID: 0}
+  _category: 0
+  _maxStack: 30
+  _isContraband: 1
+  _scent: 1
+  _concealPower: 0
+  _nutrition: 0
+  _healthRestore: 0
+  _sanityRestore: 0
+  _suspicionChange: 0
+  _isStimulant: 0
+  _blackMarketValue: 0
+  _carriedBonuses: []

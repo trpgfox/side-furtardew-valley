@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0156faf18c655240935384eb9ecbd23, type: 3}
+  m_Name: ITEM_proc_meat_steak
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.ItemDataSO
+  _id: proc_meat_steak
+  _displayName: "\uB300\uCCB4\uC721 \uC2A4\uD14C\uC774\uD06C"
+  _description: "\uBC84\uC12F\uACFC \uCF69\uC73C\uB85C \uBE5A\uC740 \uACE0\uAE30\uC758
+    \uD658\uC0C1."
+  _icon: {fileID: 0}
+  _category: 3
+  _maxStack: 10
+  _isContraband: 1
+  _scent: 4
+  _concealPower: 0
+  _nutrition: 3
+  _healthRestore: 12
+  _sanityRestore: 4
+  _suspicionChange: 0
+  _isStimulant: 0
+  _blackMarketValue: 14
+  _carriedBonuses: []

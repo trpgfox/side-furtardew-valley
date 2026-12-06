@@ -1,0 +1,480 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &260092933443578421
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3930268482580114859}
+  - component: {fileID: 7759430217850550318}
+  m_Layer: 0
+  m_Name: TimeSchedule
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3930268482580114859
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260092933443578421}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7759430217850550318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260092933443578421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f2aa4269ed6ca840953533f86f43d8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Core::Furtardew.Core.TimeScheduleManager
+  _schedule: {fileID: 11400000, guid: a4c1d690566741d469adb27738453036, type: 2}
+  _realSecondsPerTick: 7
+  _minutesPerTick: 10
+  _startDay: 0
+  _timeChanged: {fileID: 11400000, guid: 46cba5c266eafc547bf914029b1d52b2, type: 2}
+  _phaseChanged: {fileID: 11400000, guid: 3bb3b328a85aa66498975c6c50a8f51c, type: 2}
+  _dayStarted: {fileID: 11400000, guid: 61a98015a58072d4aa0ac437bed35903, type: 2}
+  _dayEnded: {fileID: 11400000, guid: 66fc6b2e3428b13409619769bcc0e426, type: 2}
+--- !u!1 &344286799721854038
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7111409103895367798}
+  - component: {fileID: 5758835335393363926}
+  m_Layer: 0
+  m_Name: Inspection
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7111409103895367798
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 344286799721854038}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5758835335393363926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 344286799721854038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 890326961b62c2f49a5627c7e2a9422b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Stealth::Furtardew.Stealth.InspectionSystem
+  _game: {fileID: 7433593640710517103}
+  _time: {fileID: 7759430217850550318}
+  _player: {fileID: 7660176915220599803}
+  _locker: {fileID: 2916356226001452929}
+  _factions: {fileID: 7441494695664263583}
+  _config: {fileID: 11400000, guid: 289108386c06de44db786025e3e9e557, type: 2}
+  _inspectionResolved: {fileID: 11400000, guid: eefda0a462522544c82465abbf76f960, type: 2}
+  _forewarning: {fileID: 11400000, guid: 3cebcf3e944798049bae49087a670190, type: 2}
+--- !u!1 &774853967335197999
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6069118186174456242}
+  - component: {fileID: 4515586734081789114}
+  m_Layer: 0
+  m_Name: Farm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6069118186174456242
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 774853967335197999}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4515586734081789114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 774853967335197999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf85985faa8c4945b003a38d1fe5272, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Farming::Furtardew.Farming.TileGridManager
+  _game: {fileID: 7433593640710517103}
+  _time: {fileID: 7759430217850550318}
+  _player: {fileID: 7660176915220599803}
+  _pockets: {fileID: 3879228007149436893}
+  _crops: {fileID: 11400000, guid: 9785c7ed2a87c0c49a8329c919834c09, type: 2}
+  _config: {fileID: 11400000, guid: 8635d65fb31423641a0bc7e3faed79de, type: 2}
+  _arableTilemap: {fileID: 0}
+  _hiddenZoneTilemap: {fileID: 0}
+  _soilTilemap: {fileID: 0}
+  _cropTilemap: {fileID: 0}
+  _tilledSoilTile: {fileID: 0}
+  _wateredSoilTile: {fileID: 0}
+--- !u!1 &1564076372869349680
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8157862556206537173}
+  - component: {fileID: 9014898631342635032}
+  m_Layer: 0
+  m_Name: HiddenStash
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8157862556206537173
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1564076372869349680}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9014898631342635032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1564076372869349680}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89535b1358c73ef4baad069756364081, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.InventoryHolder
+  _saveKey: items.stash
+  _displayName: "\uB9C8\uB8FB\uBC14\uB2E5 \uBC11 \uC740\uB2C9\uCC98"
+  _slotCount: 4
+  _database: {fileID: 11400000, guid: 8afadc79c15525d4aa93ccb6da9fbc9b, type: 2}
+  _startingItems: []
+--- !u!1 &5165479534799607087
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1603932006108385387}
+  - component: {fileID: 7433593640710517103}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1603932006108385387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5165479534799607087}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7433593640710517103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5165479534799607087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ced318a1fbb2c29488a9b05cb8973b14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Core::Furtardew.Core.GameManager
+  _seed: 0
+  _time: {fileID: 7759430217850550318}
+  _defaultSlot: slot0
+  _loadOnStart: 0
+--- !u!1 &5901571979348183422
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2195020761800429124}
+  - component: {fileID: 2916356226001452929}
+  m_Layer: 0
+  m_Name: Locker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2195020761800429124
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5901571979348183422}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2916356226001452929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5901571979348183422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89535b1358c73ef4baad069756364081, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.InventoryHolder
+  _saveKey: items.locker
+  _displayName: "\uAD00\uBB3C\uB300"
+  _slotCount: 16
+  _database: {fileID: 11400000, guid: 8afadc79c15525d4aa93ccb6da9fbc9b, type: 2}
+  _startingItems:
+  - _item: {fileID: 11400000, guid: 01a8ee652f7d8ec40aaebae687d1080d, type: 2}
+    _count: 3
+--- !u!1 &6916585355560634560
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5921506528219553971}
+  - component: {fileID: 7441494695664263583}
+  m_Layer: 0
+  m_Name: Factions
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5921506528219553971
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6916585355560634560}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7441494695664263583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6916585355560634560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17a8387509ea3024984f9df56646bbf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.FactionManager
+  _time: {fileID: 7759430217850550318}
+  _factions: {fileID: 11400000, guid: e8a762eb48b3e8746902fb622d491da6, type: 2}
+  _config: {fileID: 11400000, guid: c7189895698a5c748b410266ef44566f, type: 2}
+  _affinityChanged: {fileID: 11400000, guid: 2943cf0ca802d1f4dad100c8e5f75798, type: 2}
+  _perkUnlocked: {fileID: 11400000, guid: 7441c50f826734b4380d2b0b9ccc5689, type: 2}
+--- !u!1 &7853855269968520000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4085949025131500365}
+  - component: {fileID: 7660176915220599803}
+  - component: {fileID: 3879228007149436893}
+  m_Layer: 0
+  m_Name: PlayerState
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4085949025131500365
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7853855269968520000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 480157290132208240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7660176915220599803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7853855269968520000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776a2e9d787fab04183b33bc21001186, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Survival::Furtardew.Survival.PlayerSurvival
+  _game: {fileID: 7433593640710517103}
+  _time: {fileID: 7759430217850550318}
+  _config: {fileID: 11400000, guid: 50001f8fdcc002f4ea11c3ceba2e6af0, type: 2}
+  _species: {fileID: 11400000, guid: d6096b71e831649429be2e5810471fe4, type: 2}
+  _statChanged: {fileID: 11400000, guid: 048497019d7d2784181d087f604da961, type: 2}
+  _statusChanged: {fileID: 11400000, guid: 85d3be649df9b6d4d82a83dcd45a3b48, type: 2}
+  _skillCheckResolved: {fileID: 11400000, guid: 3b3dd7b956a3f2d47b625db616ff1aec, type: 2}
+  _sanityDepleted: {fileID: 11400000, guid: 2a33c8d3136559346ba2af50991b128e, type: 2}
+  _focusedInspectionTriggered: {fileID: 11400000, guid: 219fb1905d3691f4680c3854d77e4f64, type: 2}
+  _suspicionMaxed: {fileID: 11400000, guid: 778ecbf934d8e8847995a805282eefc3, type: 2}
+--- !u!114 &3879228007149436893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7853855269968520000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89535b1358c73ef4baad069756364081, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Furtardew.Items::Furtardew.Items.InventoryHolder
+  _saveKey: items.pockets
+  _displayName: "\uC8FC\uBA38\uB2C8"
+  _slotCount: 12
+  _database: {fileID: 11400000, guid: 8afadc79c15525d4aa93ccb6da9fbc9b, type: 2}
+  _startingItems:
+  - _item: {fileID: 11400000, guid: 58dc98e4e7cf5a549b36a0f6a2925e7b, type: 2}
+    _count: 12
+  - _item: {fileID: 11400000, guid: 396659c451e6113448bf2095a40139af, type: 2}
+    _count: 6
+  - _item: {fileID: 11400000, guid: 1f5a666975727714484b288366c173af, type: 2}
+    _count: 3
+  - _item: {fileID: 11400000, guid: 142caeadf31c20b4a8a8c798ed56e1c0, type: 2}
+    _count: 4
+  - _item: {fileID: 11400000, guid: be4f275457d48da479bad7409f2784e6, type: 2}
+    _count: 2
+--- !u!1 &7973748319855285466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 480157290132208240}
+  m_Layer: 0
+  m_Name: GameSystems
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &480157290132208240
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7973748319855285466}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1603932006108385387}
+  - {fileID: 3930268482580114859}
+  - {fileID: 4085949025131500365}
+  - {fileID: 2195020761800429124}
+  - {fileID: 8157862556206537173}
+  - {fileID: 6069118186174456242}
+  - {fileID: 5921506528219553971}
+  - {fileID: 7111409103895367798}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

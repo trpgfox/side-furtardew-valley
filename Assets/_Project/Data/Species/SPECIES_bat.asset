@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7163fc0e6d87e84e8d3663c09cebaa7, type: 3}
+  m_Name: SPECIES_bat
+  m_EditorClassIdentifier: Furtardew.Survival::Furtardew.Survival.SpeciesDataSO
+  _id: species_bat
+  _displayName: "\uBC15\uC950"
+  _description: "\uCD08\uC74C\uD30C\uB85C \uC21C\uCC30 \uB3D9\uC120\uC744 \uC77D\uB294\uB2E4."
+  _portrait: {fileID: 0}
+  _traits: 1
+  _attributeBonuses:
+  - Attribute: 4
+    Value: 2
+  - Attribute: 1
+    Value: 1
+  _seasonalSanityDrain: 00000000000000000000000000000000

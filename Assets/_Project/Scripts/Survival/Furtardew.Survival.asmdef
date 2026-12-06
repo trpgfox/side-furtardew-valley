@@ -1,0 +1,14 @@
+{
+    "name": "Furtardew.Survival",
+    "rootNamespace": "Furtardew.Survival",
+    "references": ["Furtardew.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

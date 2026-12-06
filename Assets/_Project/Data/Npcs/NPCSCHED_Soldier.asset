@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22d4d33ea916b45439dda5405462651f, type: 3}
+  m_Name: NPCSCHED_Soldier
+  m_EditorClassIdentifier: Furtardew.Factions::Furtardew.Factions.NpcScheduleSO
+  _entries:
+  - Phase: 0
+    LocationId: loc_parade_ground
+    Activity: 0
+  - Phase: 1
+    LocationId: loc_farm_official
+    Activity: 1
+  - Phase: 2
+    LocationId: loc_mess_hall
+    Activity: 0
+  - Phase: 3
+    LocationId: loc_workshop
+    Activity: 1
+  - Phase: 4
+    LocationId: loc_barracks
+    Activity: 4
+  - Phase: 5
+    LocationId: loc_meeting_hall
+    Activity: 0
+  - Phase: 6
+    LocationId: loc_barracks
+    Activity: 3
+  - Phase: 7
+    LocationId: loc_barracks
+    Activity: 3

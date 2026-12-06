@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fa3fb8a7d4a6234b82bd8d43548ffde, type: 3}
+  m_Name: CROP_mint
+  m_EditorClassIdentifier: Furtardew.Farming::Furtardew.Farming.CropDataSO
+  _id: crop_mint
+  _displayName: "\uBC15\uD558"
+  _seedItem: {fileID: 11400000, guid: 142caeadf31c20b4a8a8c798ed56e1c0, type: 2}
+  _harvestItem: {fileID: 11400000, guid: 7a063ce5dd6577842a7b6ef6e2a53ee9, type: 2}
+  _stageDays: 0100000001000000
+  _seasons: 7
+  _yieldMin: 1
+  _yieldMax: 3
+  _regrowDays: 2
+  _isQuotaCrop: 0
+  _stageTiles: []
+  _harvestableTile: {fileID: 0}
+  _witheredTile: {fileID: 0}
